@@ -32,6 +32,8 @@ Use docs/WINDOWS_TESTING.md for concise fictional-only tests. Opening an existin
 
 After this foundation, refine bank-style daily presentation and review throughput. Live bank support still requires institution/country/account types, researched compatibility and separate provider authorization. Device synchronization, server deployment, remembered window geometry and updater installation remain later work.
 
+CI (2026-12-06): `windows-portable` no longer goes through the shared runner picker; it runs on `windows-latest`. On SERVER2025-2 it failed at "Initialize Defender on the ephemeral build machine" (the script deliberately refuses non-GitHub-hosted machines), and on BUILDVM01-2 actions/setup-python could not install Python as a non-admin service account. No app code or version changed.
+
 ## README layout
 
 The README moved to the shared showcase layout (docs/REPOSITORY_STANDARDS.md section 1) on Dec 6 2026. The app has no icon yet, so the README has a text header. Docs-only; no version change.

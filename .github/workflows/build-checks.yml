@@ -13,13 +13,6 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  route:
-    # Shared routing: idle SERVER2025 runners first, GitHub-hosted otherwise.
-    uses: TechSavageWorks/.github/.github/workflows/pick-runners.yml@main
-    with:
-      jobs: windows-portable
-      use-server: ${{ vars.USE_SERVER2025 }}
-    secrets: inherit
   source-layout:
     runs-on: ubuntu-latest
     steps:
@@ -81,8 +74,12 @@ jobs:
           flutter build web --release --dart-define=APP_VERSION=0.1.0-dev.18
 
   windows-portable:
-    needs: route
-    runs-on: ${{ fromJSON(needs.route.outputs.runners)['windows-portable'] }}
+    # GitHub-hosted on purpose, never the self-hosted runners: the job enables
+    # Defender on an ephemeral machine (prepare_ci_defender.ps1 refuses any
+    # other machine) and runs native Flutter integration tests that open app
+    # windows on a desktop. The self-hosted runners are non-admin service
+    # accounts with no desktop.
+    runs-on: windows-latest
     defaults:
       run:
         shell: pwsh
