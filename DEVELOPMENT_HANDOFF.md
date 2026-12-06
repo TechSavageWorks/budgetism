@@ -31,3 +31,5 @@ All original 24 native commands remain; the bank_sync_restart_test.dart write/re
 Use docs/WINDOWS_TESTING.md for concise fictional-only tests. Opening an existing workspace does not upgrade it; first mapping explicitly does. Keep a pre-upgrade backup because dev.17 cannot read schema 8. Program files remain separate from per-user data.
 
 After this foundation, refine bank-style daily presentation and review throughput. Live bank support still requires institution/country/account types, researched compatibility and separate provider authorization. Device synchronization, server deployment, remembered window geometry and updater installation remain later work.
+
+CI (2026-12-06): `windows-portable` no longer goes through the shared runner picker; it runs on `windows-latest`. On SERVER2025-2 it failed at "Initialize Defender on the ephemeral build machine" (the script deliberately refuses non-GitHub-hosted machines), and on BUILDVM01-2 actions/setup-python could not install Python as a non-admin service account. No app code or version changed.

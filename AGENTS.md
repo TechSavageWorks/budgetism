@@ -48,6 +48,8 @@
 
 31. Dev.18 bank activity uses fictional fixtures only. Financial schema 8 is opt-in on first account mapping, after backup and fictional-account consent. Keep provider records separate from ledger transactions; pending activity never posts. Collect complete consistent pages before one encrypted source/balance/checkpoint commit. Durable IDs and revision/content checks survive retries, edits, voids and backup/restore. Missing rows are never removals. Needs Review explicitly records/matches/pairs, corrects or voids; preserve user metadata and reciprocal schedule/import links. Never rewrite a reconciled entry. Disconnect preserves history. No live adapter, credentials, automatic refresh, rule application, server setup or background worker. See docs/BANK_SYNC.md.
 
+32. The `windows-portable` CI job runs on GitHub-hosted `windows-latest`, never the owner's self-hosted runners: it enables Defender on an ephemeral machine (scripts/prepare_ci_defender.ps1 refuses anywhere else) and its native Flutter integration tests open app windows. The self-hosted runners are non-admin service accounts with no desktop.
+
 ## Repository standards (all contributors and AI tools)
 
 This repository follows the shared TechSavage1989 standard in [`docs/REPOSITORY_STANDARDS.md`](docs/REPOSITORY_STANDARDS.md), the same file in every app repository. Read it before changing anything. In short:
