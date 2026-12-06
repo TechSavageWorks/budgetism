@@ -61,3 +61,7 @@ This repository follows the shared TechSavage1989 standard in [`docs/REPOSITORY_
 - **Instructions:** this file is the single source of project rules for every tool; `CLAUDE.md` imports it. Add new rules and gotchas here.
 
 Where this file's project-specific rules differ from the shared standard, this file wins; an enforced check script wins over both.
+
+## Cloud agent handoffs
+
+Follow the [shared cloud handoff guide](https://github.com/TechSavageWorks/.github/blob/main/docs/CROSS_AGENT_HANDOFF.md) for scope, early checkpoints, standalone resume notes, and takeover. Save only non-sensitive development context in public issues and PRs; never include financial records, credentials, or private notes.
