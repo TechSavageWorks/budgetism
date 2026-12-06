@@ -31,3 +31,7 @@ All original 24 native commands remain; the bank_sync_restart_test.dart write/re
 Use docs/WINDOWS_TESTING.md for concise fictional-only tests. Opening an existing workspace does not upgrade it; first mapping explicitly does. Keep a pre-upgrade backup because dev.17 cannot read schema 8. Program files remain separate from per-user data.
 
 After this foundation, refine bank-style daily presentation and review throughput. Live bank support still requires institution/country/account types, researched compatibility and separate provider authorization. Device synchronization, server deployment, remembered window geometry and updater installation remain later work.
+
+## README layout
+
+The README moved to the shared showcase layout (docs/REPOSITORY_STANDARDS.md section 1) on Dec 6 2026. The app has no icon yet, so the README has a text header. Docs-only; no version change.
