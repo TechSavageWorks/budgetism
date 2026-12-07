@@ -72,37 +72,83 @@ Budgetism is a private personal-finance app for people who want their accounts, 
 
 Captured from the Flutter client running natively on Linux (not a validated target; the published build is Windows x64) with an encrypted local workspace that holds only fictional accounts, payees and amounts. The bank feed is the app's built-in fictional simulation.
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Transaction register with search, sorting and filters</b><br><img src="docs/images/transactions.png" alt="Transaction register with search, sorting and filters"></td>
-    <td width="50%" align="center"><b>Monthly budgets</b><br><img src="docs/images/budgets.png" alt="Monthly budgets"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Scheduled cash-flow forecast</b><br><img src="docs/images/forecasts.png" alt="Scheduled cash-flow forecast"></td>
-    <td align="center"><b>Needs Review inbox</b><br><img src="docs/images/needs-review.png" alt="Needs Review inbox"></td>
-  </tr>
-</table>
+Select a screenshot title to expand it here without leaving the README.
 
 <details>
-<summary><b>More screenshots</b></summary>
+<summary><b>Transaction register with search, sorting and filters</b></summary>
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Accounts</b><br><img src="docs/images/accounts.png" alt="Accounts"></td>
-    <td width="50%" align="center"><b>Adding a transaction</b><br><img src="docs/images/add-transaction.png" alt="Adding a transaction"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Categorization rules with preview</b><br><img src="docs/images/categorization-rules.png" alt="Categorization rules with preview"></td>
-    <td align="center"><b>Scheduled bills, income and transfers</b><br><img src="docs/images/scheduled.png" alt="Scheduled bills, income and transfers"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Financial calendar</b><br><img src="docs/images/calendar.png" alt="Financial calendar"></td>
-    <td align="center"><b>Fictional bank connection and refresh status</b><br><img src="docs/images/connections.png" alt="Fictional bank connection and refresh status"></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><b>Financial reports with date, account and CSV export options</b><br><img src="docs/images/reports.png" alt="Financial reports with date, account and CSV export options"></td>
-  </tr>
-</table>
+<img src="docs/images/transactions.png" alt="Transaction register with search, sorting and filters" width="900">
+
+</details>
+
+<details>
+<summary><b>Monthly budgets</b></summary>
+
+<img src="docs/images/budgets.png" alt="Monthly budgets" width="900">
+
+</details>
+
+<details>
+<summary><b>Scheduled cash-flow forecast</b></summary>
+
+<img src="docs/images/forecasts.png" alt="Scheduled cash-flow forecast" width="900">
+
+</details>
+
+<details>
+<summary><b>Needs Review inbox</b></summary>
+
+<img src="docs/images/needs-review.png" alt="Needs Review inbox" width="900">
+
+</details>
+
+<details>
+<summary><b>Accounts</b></summary>
+
+<img src="docs/images/accounts.png" alt="Accounts" width="900">
+
+</details>
+
+<details>
+<summary><b>Adding a transaction</b></summary>
+
+<img src="docs/images/add-transaction.png" alt="Adding a transaction" width="900">
+
+</details>
+
+<details>
+<summary><b>Categorization rules with preview</b></summary>
+
+<img src="docs/images/categorization-rules.png" alt="Categorization rules with preview" width="900">
+
+</details>
+
+<details>
+<summary><b>Scheduled bills, income and transfers</b></summary>
+
+<img src="docs/images/scheduled.png" alt="Scheduled bills, income and transfers" width="900">
+
+</details>
+
+<details>
+<summary><b>Financial calendar</b></summary>
+
+<img src="docs/images/calendar.png" alt="Financial calendar" width="900">
+
+</details>
+
+<details>
+<summary><b>Fictional bank connection and refresh status</b></summary>
+
+<img src="docs/images/connections.png" alt="Fictional bank connection and refresh status" width="900">
+
+</details>
+
+<details>
+<summary><b>Financial reports with date, account and CSV export options</b></summary>
+
+<img src="docs/images/reports.png" alt="Financial reports with date, account and CSV export options" width="900">
+
 </details>
 
 ## Download
