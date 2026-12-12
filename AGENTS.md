@@ -1,5 +1,11 @@
 # Budgetism: Read-first development rules
 
+## Standing release rules
+
+Follow the [shared release standard](https://github.com/TechSavageWorks/.github/blob/main/docs/CROSS_AGENT_HANDOFF.md#standing-release-rules) for every release. Where this app ships on Windows, build, validate, sign as required, publish, and verify its Windows release before starting the related README, tour, screenshots, or demo. Required release metadata stays in the release path. For apps without a Windows deliverable, ship the primary deliverable first.
+
+Reduce runner wait, reuse only matching verified results, cache pinned dependencies and compiler outputs where safe, and run independent work in parallel. Aim for 5–8 minutes from release start to verified publication where feasible, without skipping required tests, signing, or platform checks.
+
 1. Before any changes, read this file, DEVELOPMENT_HANDOFF.md, and docs/IMPLEMENTATION_STATUS.md. Inspect current GitHub default branch, active branches, PRs, latest releases and workflows. Prefer newer verified repository work over this source ZIP.
 2. Repository: https://github.com/TechSavage1989/budgetism. Public source and development-workflow publication were explicitly authorized October 27, 2026. No releases exist. Do not infer permission to publish releases, tags, credentials, or change visibility.
 3. Working user-confirmed baseline: 0.1.0-dev.17 everyday Home/navigation and local quick entry. The user explicitly confirmed it works and authorized dev.18 fictional bank synchronization and unified Needs Review. Current development: 0.1.0-dev.18. Neither is a production release; inspect exact run evidence.
