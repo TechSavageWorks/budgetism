@@ -108,6 +108,28 @@ jobs:
         timeout-minutes: 3
         working-directory: ${{ env.BUDGETISM_SOURCE }}
         run: powershell -NoProfile -File ./scripts/prepare_ci_defender.ps1 -ReportDirectory build/security
+      # New Windows runner images no longer bundle Git for Windows' unzip.
+      # Keep the same Flutter SDK and validation; use the image's native tar fallback.
+      - name: Provide Flutter archive extractor when unzip is unavailable
+        shell: bash
+        run: |
+          if command -v unzip >/dev/null 2>&1; then
+            exit 0
+          fi
+          bin="$(cygpath -u "$RUNNER_TEMP")/budgetism-flutter-bin"
+          mkdir -p "$bin"
+          cat > "$bin/unzip" <<'SH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          if [[ $# != 5 || "$1" != -q || "$2" != -o || "$4" != -d ]]; then
+            printf '%s\n' 'Unsupported Flutter unzip arguments' >&2
+            exit 2
+          fi
+          tar_exe="$(cygpath -u "$WINDIR")/System32/tar.exe"
+          MSYS2_ARG_CONV_EXCL='*' exec "$tar_exe" -xf "$(cygpath -aw "$3")" -C "$(cygpath -aw "$5")"
+          SH
+          chmod +x "$bin/unzip"
+          cygpath -aw "$bin" >> "$GITHUB_PATH"
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
